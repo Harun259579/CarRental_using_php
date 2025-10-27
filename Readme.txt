@@ -12,9 +12,7 @@ Import database carrental.sql (available SQL File Folder inside zip package)
 For User
 Open Your browser put inside browser “http://localhost/carrental”
 
-**************Login Details for user****************************
-Username : rayhan34009@gmail.com
-Password: 1234567890
+
 
 **************For Admin Panel***********************************
 Open Your browser put inside browser “http://localhost/carrental/admin”
